@@ -6,8 +6,9 @@ En este concurso la gente podrá poner a prueba sus conocimientos de cultura gen
 
 El programa esta organizado de la siguiente manera:
 * 2 estructuras:
+ >Una para identificar al participante
 ```
-typedef struct //estructura para  identificar a la persona que usa el programa
+typedef struct
 {
     char nombre[50];
     char usuario[50];
@@ -16,8 +17,9 @@ typedef struct //estructura para  identificar a la persona que usa el programa
 }jugador;
 
 ```
+>Otra para hacer un resumen de lo que ha ganado y perdido
 ```
-typedef struct //estructura que se usa al final para hacer un resumen de la jugada diciendo el dinero que ha perdido en cada pregunta y el dinero ganado
+typedef struct
 {
     int perdidas[6];
     int fin;

@@ -1,4 +1,6 @@
 ## **Bienvenido a Atrapa 2 millones!!**
+![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/logo.png)
+
 En este programa podrás disfrutar del concurso más emocionante de todos los tiempos.
 
 El objetivo inicial del trabajo era recrear el famosísimo concurso televisivo de _Atrapa un millón_.

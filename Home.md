@@ -85,7 +85,14 @@ void pregunta11()
 Al ejecutar el programa, lo primero que tendrá que hacer el usuario es introducir su nombre, edad y nombre con el que quiere ser nombrado. Una vez haya hecho eso, verá el menú del programa como aparece en la imagen: 
 ![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/inicio_programa.PNG)
 
+Al introducir 1, seleccionas explicación y juegos:
+![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/explicacion_y_reglas.png)
 
+Al introducir 2, seleccionas el dinero con el que quieres jugar y con ello el nivel de dificultad del juego:
+![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/condiciones_iniciales.png)
 
+Al introducir 3, aparece una serie de juegos similares que podrían gustar al usuario:
+![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/otros_juegos.png)
 
-
+Al introducir 4, directamente comienza el juego. Y te da a elegir entre 2 cantidades distintas de dinero con el que quieres jugar. Siendo la opción con menos dinero la que contiene preguntas con nivel de dificultad fácil o relativamente fácil, mientras que la opción 2, de más dinero, contiene preguntas de nivel difícil:
+![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/juego.png)

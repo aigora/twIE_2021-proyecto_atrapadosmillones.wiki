@@ -19,3 +19,6 @@
 
 >Si por el contrario seleccionas la opción 2 con 100k, comienza con la primera pregunta de nivel difícil, con indicaciones acerca de cómo responderla:
 ![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/opcion2.png)
+
+## Ficheros
+En el programa utilizamos ficheros para imprimir por pantalla las preguntas y respuestas. Se accede a ellas mediante una función con el nombre de la pregunta o respuesta a la que va asociada, y están escritas en formato _txt_

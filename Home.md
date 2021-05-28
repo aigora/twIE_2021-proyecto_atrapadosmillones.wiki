@@ -9,7 +9,7 @@ En este concurso la gente podrá poner a prueba sus conocimientos de cultura gen
 El programa esta organizado de la siguiente manera:
 
 ### 2 estructuras:
- >Una para identificar al participante
+ >Una que se llama 'jugador' para identificar al participante en la que el programa pide nombre, edad y nombre de usuario
 ```
 typedef struct
 {
@@ -20,16 +20,21 @@ typedef struct
 }jugador;
 
 ```
->Otra para hacer un resumen de lo que ha ganado y perdido
+>Y otra llamada 'premio' para hacer un resumen de lo que ha ganado y perdido. Esta estructura recae en un vector de estructura que almacena lo que pierde el participante en cada ronda, exponiéndolo al final del juego.
 ```
 typedef struct
 {
-    int perdidas[6];
-    int fin;
+    int per1;
+    int per2;
+    int per3;
+    int per4;
+    int per5;
+    int per6;
+    int per7;
 }premio;
 ```
 ### 4 funciones:
->Una función para calcular el dinero que le queda después de la pregunta
+>Una función para calcular el dinero que le queda después de cada pregunta
 ```
 int drestante(int d,int r)
 {
@@ -38,7 +43,7 @@ int drestante(int d,int r)
     return dres;
 }
 ```
->Una función que calcula el dinero que ha perdido en la pregunta
+>Una función que calcula el dinero que ha perdido en cada pregunta. Como el dinero que el usuario mete en cada respuesta se almacena en un vector, esta funcion suma el dinero que se ha depositado en las opciones incorrectas, consiguiendo asi obtener el dinero perdido total.
 ```
 int resta(int election[5],int correcta)
 {
@@ -82,26 +87,3 @@ void pregunta11()
     }  
 }
 ```
-### Ejecución del programa
->Al ejecutar el programa, lo primero que tendrá que hacer el usuario es introducir su nombre, edad y nombre con el que quiere ser nombrado, esto se realiza mediante el uso de la estructura _jugador_. Una vez haya hecho eso, verá el menú del programa como aparece en la imagen: 
-![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/inicio_programa.PNG)
-
->Al introducir 1, seleccionas explicación y juegos:
-![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/explicacion_y_reglas.png)
-
->Al introducir 2, seleccionas el dinero con el que quieres jugar y con ello el nivel de dificultad del juego:
-![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/condiciones_iniciales.png)
-
->Al introducir 3, aparece una serie de juegos similares que podrían gustar al usuario:
-![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/otros_juegos.png)
-
->Al introducir 4, directamente comienza el juego. Y te da a elegir entre 2 cantidades distintas de dinero con el que quieres jugar. Siendo la opción con menos dinero la que contiene preguntas con nivel de dificultad fácil o relativamente fácil, mientras que la opción 2, de más dinero, contiene preguntas de nivel difícil:
-![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/juego.png)
-
->Si seleccionas la opción 1 con 50k, comienza con la primera pregunta de nivel fácil con algunas indicaciones acerca de como responder a la pregunta:
-![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/opcion1.png)
-
->Si por el contrario seleccionas la opción 2 con 100k, comienza con la primera pregunta de nivel difícil, con indicaciones acerca de cómo responderla:
-![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/opcion2.png)
-
-## Ficheros

@@ -23,7 +23,7 @@
 >Para responder a cada pregunta el usuario debe introducir la cantidad de fajos de billetes que quiere apostar a cada respuesta. Esto se realiza mediante un vector cuyas componentes van almacenando la cantidad que introduce el usuario. La primera componente del vector refleja la cantidad que se apuesta a la opción A, la segunda refleja la de la opción B y así sucesivamente. Por eso el jugador deberá introducir en orden la cantidad que introduce en cada respuesta. En particular en este ejemplo, se ha apostado 10 fajos a la opcion A, 30 a la opcion B, 10 a la opcion C, otros 10 a la D y finalmente 0 a la E.
 ![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/respuesta.png)
 
-
+>Al acabar el juego, el programa te dice lo perdido en cada pregunta mediante la estructura 'premio'. Usando un vector de estructura que almacena estos datos conseguimos dicha funcionalidad.
 ![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/fin_programa.PNG)
 ## Ficheros
 En el programa utilizamos ficheros para imprimir por pantalla las preguntas y respuestas. Se accede a ellas mediante una función con el nombre de la pregunta o respuesta a la que va asociada, y están escritas en formato _txt_. Estas funciones abren los ficheros en modo lectura mediante un puntero y devuelven al programa el impreso de las preguntas y respuestas. 

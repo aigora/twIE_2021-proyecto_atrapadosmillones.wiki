@@ -100,3 +100,6 @@ void pregunta11()
 
 >Si seleccionas la opción 1 con 50k, comienza con la primera pregunta de nivel fácil con algunas indicaciones acerca de como responder a la pregunta:
 ![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/opcion1.png)
+
+>Si por el contrario seleccionas la opción 2 con 100k, comienza con la primera pregunta de nivel difícil, con indicaciones acerca de cómo responderla:
+![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/opcion2.png)

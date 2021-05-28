@@ -1,4 +1,4 @@
-## **Bienvenido a Atrapa 2 millones!!**
+# **Bienvenido a Atrapa 2 millones!!**
 ![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/logo.png)
 
 En este programa podrás disfrutar del concurso más emocionante de todos los tiempos.
@@ -7,7 +7,8 @@ El objetivo inicial del trabajo era recrear el famosísimo concurso televisivo d
 En este concurso la gente podrá poner a prueba sus conocimientos de cultura general sobre temas variados tales como deportes, historia o geografía.
 
 El programa esta organizado de la siguiente manera:
-* **2 estructuras**:
+
+### 2 estructuras:
  >Una para identificar al participante
 ```
 typedef struct
@@ -27,7 +28,7 @@ typedef struct
     int fin;
 }premio;
 ```
-* **4 funciones**:
+### 4 funciones:
 >Una función para calcular el dinero que le queda después de la pregunta
 ```
 int drestante(int d,int r)
@@ -81,7 +82,7 @@ void pregunta11()
     }  
 }
 ```
-* **Ejecución del programa**
+### Ejecución del programa
 >Al ejecutar el programa, lo primero que tendrá que hacer el usuario es introducir su nombre, edad y nombre con el que quiere ser nombrado. Una vez haya hecho eso, verá el menú del programa como aparece en la imagen: 
 ![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/inicio_programa.PNG)
 

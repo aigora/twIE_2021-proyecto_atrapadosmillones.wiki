@@ -83,7 +83,7 @@ void pregunta11()
 }
 ```
 ### Ejecución del programa
->Al ejecutar el programa, lo primero que tendrá que hacer el usuario es introducir su nombre, edad y nombre con el que quiere ser nombrado. Una vez haya hecho eso, verá el menú del programa como aparece en la imagen: 
+>Al ejecutar el programa, lo primero que tendrá que hacer el usuario es introducir su nombre, edad y nombre con el que quiere ser nombrado, esto se realiza mediante el uso de la estructura _jugador_. Una vez haya hecho eso, verá el menú del programa como aparece en la imagen: 
 ![](https://github.com/aigora/twIE_2021-proyecto_atrapadosmillones/blob/master/im%C3%A1genes/inicio_programa.PNG)
 
 >Al introducir 1, seleccionas explicación y juegos:
